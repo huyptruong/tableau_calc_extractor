@@ -1,0 +1,4 @@
+term,xpath,allowed_attributes,output_columns
+datasource,"./*[local-name()='datasources']/*[local-name()='datasource']","caption,name","datasource_caption"
+field_physical,"./*[local-name()='columns']/*[local-name()='column']","name,datatype,ordinal","field_name,datatype"
+field_calculated,"./*[local-name()='column'][*[local-name()='calculation']]","caption,name,datatype","field_name,datatype"

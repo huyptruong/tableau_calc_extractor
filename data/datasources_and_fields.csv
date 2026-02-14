@@ -1,0 +1,89 @@
+upload_id,datasource_caption,field_name,datatype
+1,Sample - Superstore,Row ID,integer
+1,Sample - Superstore,Order ID,string
+1,Sample - Superstore,Order Date,date
+1,Sample - Superstore,Ship Date,date
+1,Sample - Superstore,Ship Mode,string
+1,Sample - Superstore,Customer ID,string
+1,Sample - Superstore,Customer Name,string
+1,Sample - Superstore,Segment,string
+1,Sample - Superstore,Country/Region,string
+1,Sample - Superstore,City,string
+1,Sample - Superstore,State/Province,string
+1,Sample - Superstore,Postal Code,string
+1,Sample - Superstore,Region,string
+1,Sample - Superstore,Product ID,string
+1,Sample - Superstore,Category,string
+1,Sample - Superstore,Sub-Category,string
+1,Sample - Superstore,Product Name,string
+1,Sample - Superstore,Sales,real
+1,Sample - Superstore,Quantity,integer
+1,Sample - Superstore,Discount,real
+1,Sample - Superstore,Profit,real
+1,Sample - Superstore,Row ID,integer
+1,Sample - Superstore,Order ID,string
+1,Sample - Superstore,Order Date,date
+1,Sample - Superstore,Ship Date,date
+1,Sample - Superstore,Ship Mode,string
+1,Sample - Superstore,Customer ID,string
+1,Sample - Superstore,Customer Name,string
+1,Sample - Superstore,Segment,string
+1,Sample - Superstore,Country/Region,string
+1,Sample - Superstore,City,string
+1,Sample - Superstore,State/Province,string
+1,Sample - Superstore,Postal Code,string
+1,Sample - Superstore,Region,string
+1,Sample - Superstore,Product ID,string
+1,Sample - Superstore,Category,string
+1,Sample - Superstore,Sub-Category,string
+1,Sample - Superstore,Product Name,string
+1,Sample - Superstore,Sales,real
+1,Sample - Superstore,Quantity,integer
+1,Sample - Superstore,Discount,real
+1,Sample - Superstore,Profit,real
+1,Sample - Superstore,`self delete,real
+1,Sample - Superstore,`profit ratio,real
+2,Sample - Superstore,Row ID,integer
+2,Sample - Superstore,Order ID,string
+2,Sample - Superstore,Order Date,date
+2,Sample - Superstore,Ship Date,date
+2,Sample - Superstore,Ship Mode,string
+2,Sample - Superstore,Customer ID,string
+2,Sample - Superstore,Customer Name,string
+2,Sample - Superstore,Segment,string
+2,Sample - Superstore,Country/Region,string
+2,Sample - Superstore,City,string
+2,Sample - Superstore,State/Province,string
+2,Sample - Superstore,Postal Code,string
+2,Sample - Superstore,Region,string
+2,Sample - Superstore,Product ID,string
+2,Sample - Superstore,Category,string
+2,Sample - Superstore,Sub-Category,string
+2,Sample - Superstore,Product Name,string
+2,Sample - Superstore,Sales,real
+2,Sample - Superstore,Quantity,integer
+2,Sample - Superstore,Discount,real
+2,Sample - Superstore,Profit,real
+2,Sample - Superstore,Row ID,integer
+2,Sample - Superstore,Order ID,string
+2,Sample - Superstore,Order Date,date
+2,Sample - Superstore,Ship Date,date
+2,Sample - Superstore,Ship Mode,string
+2,Sample - Superstore,Customer ID,string
+2,Sample - Superstore,Customer Name,string
+2,Sample - Superstore,Segment,string
+2,Sample - Superstore,Country/Region,string
+2,Sample - Superstore,City,string
+2,Sample - Superstore,State/Province,string
+2,Sample - Superstore,Postal Code,string
+2,Sample - Superstore,Region,string
+2,Sample - Superstore,Product ID,string
+2,Sample - Superstore,Category,string
+2,Sample - Superstore,Sub-Category,string
+2,Sample - Superstore,Product Name,string
+2,Sample - Superstore,Sales,real
+2,Sample - Superstore,Quantity,integer
+2,Sample - Superstore,Discount,real
+2,Sample - Superstore,Profit,real
+2,Sample - Superstore,`self delete,real
+2,Sample - Superstore,`profit ratio,real
